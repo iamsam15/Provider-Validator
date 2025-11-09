@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+pandas
+sqlalchemy
+httpx
+python-dotenv
+python-multipart
+pillow
+pytesseract
+pdfplumber
+fuzzywuzzy
+python-Levenshtein
+psycopg2
